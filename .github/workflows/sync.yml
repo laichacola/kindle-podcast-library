@@ -1,0 +1,67 @@
+name: Sync Notion Podcasts to Kindle OPDS
+
+on:
+  schedule:
+    # 09:00 HKT (01:00 UTC) every Sunday and Tuesday
+    # (1 hour after the 08:00 HKT remote Notion podcast summary jobs)
+    - cron: "0 1 * * 0,2"
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Force rebuild all episodes from Notion"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache LXGW WenKai fonts
+        id: cache-fonts
+        uses: actions/cache@v4
+        with:
+          path: fonts
+          key: lxgw-wenkai-v1.530
+
+      - name: Download LXGW WenKai fonts
+        if: steps.cache-fonts.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p fonts
+          curl -sSL -o fonts/LXGWWenKai-Regular.ttf https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf
+          curl -sSL -o fonts/LXGWWenKai-Medium.ttf https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf
+
+      - name: Sync new & updated episodes from Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force_rebuild }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          python sync_from_notion_api.py --docs docs --base-url "https://laichacola.github.io/kindle-podcast-library" $FORCE_FLAG
+
+      - name: Commit & push updated EPUBs and OPDS catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "Sync Notion podcasts to Kindle OPDS ($(date -u +%Y-%m-%d))"
+          git push origin main
