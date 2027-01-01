@@ -1,0 +1,79 @@
+{
+  "updated": "2027-01-01T01:12:06Z",
+  "base_url": "https://laichacola.github.io/kindle-podcast-library",
+  "count": 8,
+  "books": [
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-12-28-improve-fascia-for-health-mobility-pain-relief",
+      "date": "2026-12-28",
+      "title": "Improve Fascia for Health, Mobility & Pain Relief",
+      "epub": "books/huberman/2026-12-28-improve-fascia-for-health-mobility-pain-relief.epub",
+      "sha256": "807ababab8704f4b"
+    },
+    {
+      "show": "allin",
+      "folder": "All-In Podcast",
+      "slug": "2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n",
+      "date": "2026-12-24",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "epub": "books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.epub",
+      "sha256": "23e82fb92f150843"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len",
+      "date": "2026-12-21",
+      "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+      "epub": "books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.epub",
+      "sha256": "a594d36681fcbd7f"
+    },
+    {
+      "show": "allin",
+      "folder": "All-In Podcast",
+      "slug": "2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe",
+      "date": "2026-12-19",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "epub": "books/allin/2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe.epub",
+      "sha256": "bbbb729f540eadca"
+    },
+    {
+      "show": "allin",
+      "folder": "All-In Podcast",
+      "slug": "2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n",
+      "date": "2026-12-16",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "epub": "books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.epub",
+      "sha256": "f8499963d06f8144"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan",
+      "date": "2026-12-14",
+      "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+      "epub": "books/huberman/2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan.epub",
+      "sha256": "237ce0f93962ce8d"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon",
+      "date": "2026-12-07",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "epub": "books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.epub",
+      "sha256": "a4492b2bfa8bebbd"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil",
+      "date": "2026-11-30",
+      "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+      "epub": "books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.epub",
+      "sha256": "907772293b1714aa"
+    }
+  ]
+}

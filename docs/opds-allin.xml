@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:kindle-podcast-library:allin</id>
+  <title>All-In Podcast Summaries</title>
+  <updated>2027-01-01T01:12:06Z</updated>
+  <author><name>Notion Podcast Library</name></author>
+  <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-allin.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>[2026-12-24] Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source</title>
+    <id>urn:kindle-podcast-library:allin:2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n</id>
+    <updated>2026-12-26T08:05:41.107Z</updated>
+    <author><name>All-In Podcast (Summary)</name></author>
+    <summary type="text">[54m · Jason Calacanis w/ Clément Delangue (Hugging Face CEO)] Hugging Face CEO Clément Delangue 拆解開源模型如何以 6 倍低成本搶下 80% token 流量並封頂閉源定價權，首度細數 7 月源自 OpenAI 嘅 17,000 次 agent 網攻如何暴露安全 guardrails 反鎖防禦方，並為 NVIDIA 逾 $10B 收購案反擊華府游說。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-12-19] Lutnick Testifies, Market Rallies, RSI Potential, Buffett&#x27;s Leaked Will</title>
+    <id>urn:kindle-podcast-library:allin:2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe</id>
+    <updated>2026-12-26T08:06:29.493Z</updated>
+    <author><name>All-In Podcast (Summary)</name></author>
+    <summary type="text">[1h 17m · Chamath Palihapitiya, Jason Calacanis, David Sacks, David Friedberg] Lutnick 國會聽證會反擊晶片走私指控觸發 NVDA 單日大升 12%，四位主持隨即激辯 Anthropic 3.8 小時 RSI 突破會否壓縮 AI 晶片超額盈利，並就紐約市規管 Amazon DSP 法案起爭執及齊轟 Warren Buffett $160B 遺囑與免稅慈善體系。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-12-16] Andy Jassy: Amazon&#x27;s AI Buildout, $1T AWS, Open Source, NYC vs Amazon &amp; the Data Center Fight</title>
+    <id>urn:kindle-podcast-library:allin:2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n</id>
+    <updated>2026-12-26T08:06:29.493Z</updated>
+    <author><name>All-In Podcast (Summary)</name></author>
+    <summary type="text">[1h 6m · David Friedberg w/ Andy Jassy (Amazon CEO)] Amazon CEO Andy Jassy 首次明牌 AWS AI 首 3 年年化營收破 $25B（比早期快 440 倍）、目標 10–20 年內突破 $1T 年營收，拆解 $220B+ CapEx 2–3 年伺服器回本邏輯與電力樽頸，力挺開源模型 Argo，並警告紐約配送法案將迫使 Amazon 撤出市內配送。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.epub" type="application/epub+zip"/>
+  </entry>
+</feed>

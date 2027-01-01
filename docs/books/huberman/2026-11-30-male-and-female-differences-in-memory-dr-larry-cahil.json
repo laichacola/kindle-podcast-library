@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil",
+  "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+  "book_title": "[2026-11-30] Male and Female Differences in Memory | Dr. Larry Cahill",
+  "date": "2026-11-30",
+  "duration": "2h 7m",
+  "guest": "Dr. Larry Cahill, PhD (Professor of Neurobiology & Behavior, UC Irvine)",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Hormones & Immune",
+    "Mental Health & Stress"
+  ],
+  "summary": "UC Irvine 神經生物學家 Larry Cahill 揭示情緒記憶嘅性別神經差異（女性左杏仁核記細節、男性右杏仁核記大意），解釋皮質醇如何隨月經週期翻轉效應、避孕藥改變記憶模式，以及為何記憶補劑多屬無效。",
+  "episode_link": "https://www.youtube.com/watch?v=MqVTEJSLqr0",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581e49c7ae34b8fbb0ad1",
+  "edited": "2026-12-26T08:17:32.952Z",
+  "epub": "books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.epub",
+  "cover": "books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.png",
+  "sha256": "907772293b1714aa"
+}

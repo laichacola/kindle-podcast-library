@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len",
+  "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+  "book_title": "[2026-12-21] How Psychedelics Change Your Brain | Dr. Gül Dölen",
+  "date": "2026-12-21",
+  "duration": "2h 37m",
+  "guest": "Dr. Gül Dölen, MD, PhD (Professor of Psychology, UC Berkeley)",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Mental Health & Stress",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "UC Berkeley 神經科學家 Dr. Gül Dölen 指出迷幻藥並非獨立解藥，而係透過 metaplasticity 重開大腦 critical periods（Ketamine 48 小時、MDMA/Psilocybin 2–3 週、Ibogaine 逾 1 個月），配合治療或中風復健先會見效，並詳列精神病史與心律安全禁忌。",
+  "episode_link": "https://www.youtube.com/watch?v=P6OZG0k3w_U",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581f2bd7de5c3b17f6ba0",
+  "edited": "2026-12-26T08:17:32.952Z",
+  "epub": "books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.epub",
+  "cover": "books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.png",
+  "sha256": "a594d36681fcbd7f"
+}

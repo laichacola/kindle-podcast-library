@@ -1,0 +1,24 @@
+{
+  "show": "allin",
+  "show_name": "All-In Podcast Summaries",
+  "folder": "All-In Podcast",
+  "slug": "2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n",
+  "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+  "book_title": "[2026-12-24] Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+  "date": "2026-12-24",
+  "duration": "54m",
+  "guest": "Jason Calacanis w/ Clément Delangue (Hugging Face CEO)",
+  "topics": [
+    "AI",
+    "Markets & Tech",
+    "Policy & Regulation",
+    "Geopolitics"
+  ],
+  "summary": "Hugging Face CEO Clément Delangue 拆解開源模型如何以 6 倍低成本搶下 80% token 流量並封頂閉源定價權，首度細數 7 月源自 OpenAI 嘅 17,000 次 agent 網攻如何暴露安全 guardrails 反鎖防禦方，並為 NVIDIA 逾 $10B 收購案反擊華府游說。",
+  "episode_link": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+  "notion_url": "https://app.notion.com/p/442199fbcc758189b4bef4dd050da8ae",
+  "edited": "2026-12-26T08:05:41.107Z",
+  "epub": "books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.epub",
+  "cover": "books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.png",
+  "sha256": "23e82fb92f150843"
+}

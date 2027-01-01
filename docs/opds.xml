@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:kindle-podcast-library:root</id>
+  <title>Notion Podcast Library</title>
+  <updated>2027-01-01T01:12:06Z</updated>
+  <author><name>Notion Podcast Library</name></author>
+  <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+
+  <entry>
+    <title>最新更新 · All Latest (8)</title>
+    <id>urn:kindle-podcast-library:nav:latest</id>
+    <updated>2027-01-01T01:12:06Z</updated>
+    <content type="text">Huberman Lab + All-In Podcast 按日期倒序排列</content>
+    <link rel="subsection" href="https://laichacola.github.io/kindle-podcast-library/opds-latest.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  </entry>
+
+  <entry>
+    <title>Huberman Lab Summaries (5)</title>
+    <id>urn:kindle-podcast-library:nav:huberman</id>
+    <updated>2027-01-01T01:12:06Z</updated>
+    <content type="text">Andrew Huberman 神經科學、健康與實操協議筆記</content>
+    <link rel="subsection" href="https://laichacola.github.io/kindle-podcast-library/opds-huberman.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  </entry>
+
+  <entry>
+    <title>All-In Podcast Summaries (3)</title>
+    <id>urn:kindle-podcast-library:nav:allin</id>
+    <updated>2027-01-01T01:12:06Z</updated>
+    <content type="text">矽谷科技、AI、宏觀市場與政策深度拆解</content>
+    <link rel="subsection" href="https://laichacola.github.io/kindle-podcast-library/opds-allin.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  </entry>
+</feed>

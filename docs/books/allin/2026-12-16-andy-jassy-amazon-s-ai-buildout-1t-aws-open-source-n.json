@@ -1,0 +1,24 @@
+{
+  "show": "allin",
+  "show_name": "All-In Podcast Summaries",
+  "folder": "All-In Podcast",
+  "slug": "2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n",
+  "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "book_title": "[2026-12-16] Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+  "date": "2026-12-16",
+  "duration": "1h 6m",
+  "guest": "David Friedberg w/ Andy Jassy (Amazon CEO)",
+  "topics": [
+    "AI",
+    "Markets & Tech",
+    "Energy & Science",
+    "Policy & Regulation"
+  ],
+  "summary": "Amazon CEO Andy Jassy 首次明牌 AWS AI 首 3 年年化營收破 $25B（比早期快 440 倍）、目標 10–20 年內突破 $1T 年營收，拆解 $220B+ CapEx 2–3 年伺服器回本邏輯與電力樽頸，力挺開源模型 Argo，並警告紐約配送法案將迫使 Amazon 撤出市內配送。",
+  "episode_link": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+  "notion_url": "https://app.notion.com/p/442199fbcc758195a826f7796d0b68b2",
+  "edited": "2026-12-26T08:06:29.493Z",
+  "epub": "books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.epub",
+  "cover": "books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.png",
+  "sha256": "f8499963d06f8144"
+}

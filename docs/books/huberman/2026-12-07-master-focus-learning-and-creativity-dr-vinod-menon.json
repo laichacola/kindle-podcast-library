@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon",
+  "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+  "book_title": "[2026-12-07] Master Focus, Learning and Creativity | Dr. Vinod Menon",
+  "date": "2026-12-07",
+  "duration": "2h 15m",
+  "guest": "Dr. Vinod Menon, PhD (Professor of Psychiatry & Behavioral Sciences, Stanford University)",
+  "topics": [
+    "Dopamine & Focus",
+    "Neuroplasticity & Brain",
+    "Mental Health & Stress",
+    "Habits & Performance"
+  ],
+  "summary": "史丹福腦網絡專家 Vinod Menon 拆解 Salience Network 與 DMN 點樣主宰專注、ADHD 與創造力，揭示 70% 放空思緒關乎他人眼光、單劑 Ritalin 可重置 ADHD 迴路，並警示被動用 AI 抄答案會阻礙技能建立。",
+  "episode_link": "https://www.youtube.com/watch?v=2MVPbYbZ7ao",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581eda05ce171dc840768",
+  "edited": "2026-12-26T08:17:32.952Z",
+  "epub": "books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.epub",
+  "cover": "books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.png",
+  "sha256": "a4492b2bfa8bebbd"
+}

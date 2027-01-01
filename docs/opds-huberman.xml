@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:kindle-podcast-library:huberman</id>
+  <title>Huberman Lab Summaries</title>
+  <updated>2027-01-01T01:12:06Z</updated>
+  <author><name>Notion Podcast Library</name></author>
+  <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-huberman.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>[2026-12-28] Improve Fascia for Health, Mobility &amp; Pain Relief</title>
+    <id>urn:kindle-podcast-library:huberman:2026-12-28-improve-fascia-for-health-mobility-pain-relief</id>
+    <updated>2026-12-29T01:17:26.213Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 36m · Andrew Huberman (Solo)] Andrew Huberman 深入拆解筋膜（fascia）嘅解剖結構、膠原重塑機制與痛症根源，指出單靠飲水唔足以潤滑筋膜，並整合 4 大零成本日常協議：每日 hip extension、先 permissive 後 instructive 伸展、低於痛閾嘅軟球筋膜放鬆，以及每日 20–30 秒 skipping 彈性回彈訓練。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-28-improve-fascia-for-health-mobility-pain-relief.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-28-improve-fascia-for-health-mobility-pain-relief.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-28-improve-fascia-for-health-mobility-pain-relief.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-12-21] How Psychedelics Change Your Brain | Dr. Gül Dölen</title>
+    <id>urn:kindle-podcast-library:huberman:2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len</id>
+    <updated>2026-12-26T08:17:32.952Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 37m · Dr. Gül Dölen, MD, PhD (Professor of Psychology, UC Berkeley)] UC Berkeley 神經科學家 Dr. Gül Dölen 指出迷幻藥並非獨立解藥，而係透過 metaplasticity 重開大腦 critical periods（Ketamine 48 小時、MDMA/Psilocybin 2–3 週、Ibogaine 逾 1 個月），配合治療或中風復健先會見效，並詳列精神病史與心律安全禁忌。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-12-14] Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman</title>
+    <id>urn:kindle-podcast-library:huberman:2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan</id>
+    <updated>2026-12-26T08:17:32.952Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 27m · Dr. Daniel Lieberman, PhD (Professor of Human Evolutionary Biology, Harvard University)] 哈佛演化生物學家 Daniel Lieberman 以 Evolutionary Mismatch 拆解現代慢性病根源，提出每週 150 分鐘步行、2 次肌力訓練、骨骼負重與背部肌耐力訓練，配合飲食與睡眠可延長 9–10 年 healthspan。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-12-07] Master Focus, Learning and Creativity | Dr. Vinod Menon</title>
+    <id>urn:kindle-podcast-library:huberman:2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon</id>
+    <updated>2026-12-26T08:17:32.952Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 15m · Dr. Vinod Menon, PhD (Professor of Psychiatry &amp; Behavioral Sciences, Stanford University)] 史丹福腦網絡專家 Vinod Menon 拆解 Salience Network 與 DMN 點樣主宰專注、ADHD 與創造力，揭示 70% 放空思緒關乎他人眼光、單劑 Ritalin 可重置 ADHD 迴路，並警示被動用 AI 抄答案會阻礙技能建立。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-30] Male and Female Differences in Memory | Dr. Larry Cahill</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil</id>
+    <updated>2026-12-26T08:17:32.952Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 7m · Dr. Larry Cahill, PhD (Professor of Neurobiology &amp; Behavior, UC Irvine)] UC Irvine 神經生物學家 Larry Cahill 揭示情緒記憶嘅性別神經差異（女性左杏仁核記細節、男性右杏仁核記大意），解釋皮質醇如何隨月經週期翻轉效應、避孕藥改變記憶模式，以及為何記憶補劑多屬無效。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.epub" type="application/epub+zip"/>
+  </entry>
+</feed>
