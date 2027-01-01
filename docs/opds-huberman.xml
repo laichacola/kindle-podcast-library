@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:kindle-podcast-library:huberman</id>
   <title>Huberman Lab Summaries</title>
-  <updated>2027-01-01T01:18:36Z</updated>
+  <updated>2027-01-01T01:39:22Z</updated>
   <author><name>Notion Podcast Library</name></author>
   <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-huberman.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
