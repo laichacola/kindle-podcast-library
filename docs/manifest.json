@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T01:12:06Z",
+  "updated": "2027-01-01T01:18:36Z",
   "base_url": "https://laichacola.github.io/kindle-podcast-library",
-  "count": 8,
+  "count": 39,
   "books": [
     {
       "show": "huberman",
@@ -10,7 +10,7 @@
       "date": "2026-12-28",
       "title": "Improve Fascia for Health, Mobility & Pain Relief",
       "epub": "books/huberman/2026-12-28-improve-fascia-for-health-mobility-pain-relief.epub",
-      "sha256": "807ababab8704f4b"
+      "sha256": "7fc619e99e457ce1"
     },
     {
       "show": "allin",
@@ -19,7 +19,7 @@
       "date": "2026-12-24",
       "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
       "epub": "books/allin/2026-12-24-hugging-face-ceo-inside-the-openai-hack-selling-to-n.epub",
-      "sha256": "23e82fb92f150843"
+      "sha256": "539e54d9d73cbe26"
     },
     {
       "show": "huberman",
@@ -28,7 +28,7 @@
       "date": "2026-12-21",
       "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
       "epub": "books/huberman/2026-12-21-how-psychedelics-change-your-brain-dr-g-l-d-len.epub",
-      "sha256": "a594d36681fcbd7f"
+      "sha256": "3be95462eed32584"
     },
     {
       "show": "allin",
@@ -37,7 +37,7 @@
       "date": "2026-12-19",
       "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
       "epub": "books/allin/2026-12-19-lutnick-testifies-market-rallies-rsi-potential-buffe.epub",
-      "sha256": "bbbb729f540eadca"
+      "sha256": "05fdb716012a9c27"
     },
     {
       "show": "allin",
@@ -46,7 +46,7 @@
       "date": "2026-12-16",
       "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
       "epub": "books/allin/2026-12-16-andy-jassy-amazon-s-ai-buildout-1t-aws-open-source-n.epub",
-      "sha256": "f8499963d06f8144"
+      "sha256": "3e1c5bc12b346c0c"
     },
     {
       "show": "huberman",
@@ -55,7 +55,7 @@
       "date": "2026-12-14",
       "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
       "epub": "books/huberman/2026-12-14-maximize-whole-body-health-vigor-with-science-dr-dan.epub",
-      "sha256": "237ce0f93962ce8d"
+      "sha256": "8fc7856907634587"
     },
     {
       "show": "huberman",
@@ -64,7 +64,7 @@
       "date": "2026-12-07",
       "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
       "epub": "books/huberman/2026-12-07-master-focus-learning-and-creativity-dr-vinod-menon.epub",
-      "sha256": "a4492b2bfa8bebbd"
+      "sha256": "48d51d38f9d33569"
     },
     {
       "show": "huberman",
@@ -73,7 +73,286 @@
       "date": "2026-11-30",
       "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
       "epub": "books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.epub",
-      "sha256": "907772293b1714aa"
+      "sha256": "5252f87da057c351"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-23-access-the-power-of-now-to-experience-life-more-full",
+      "date": "2026-11-23",
+      "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+      "epub": "books/huberman/2026-11-23-access-the-power-of-now-to-experience-life-more-full.epub",
+      "sha256": "c1bfb7e6490f85d5"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets",
+      "date": "2026-11-16",
+      "title": "Mushrooms for the Mind & Immune System | Paul Stamets",
+      "epub": "books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.epub",
+      "sha256": "51741b413f7665c1"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna",
+      "date": "2026-11-09",
+      "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
+      "epub": "books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub",
+      "sha256": "b2ecfc40d6bcb55b"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-02-access-the-sublime-live-your-best-life-robert-greene",
+      "date": "2026-11-02",
+      "title": "Access the Sublime & Live Your Best Life | Robert Greene",
+      "epub": "books/huberman/2026-11-02-access-the-sublime-live-your-best-life-robert-greene.epub",
+      "sha256": "ca5b3db0b706779d"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-10-26-unlocking-persistent-motivation-extreme-resilience-r",
+      "date": "2026-10-26",
+      "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
+      "epub": "books/huberman/2026-10-26-unlocking-persistent-motivation-extreme-resilience-r.epub",
+      "sha256": "a55918b5aad795c0"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar",
+      "date": "2026-10-19",
+      "title": "What Makes Great Leaders & How to Live an Extraordinary Life | Dr. Jared Diamond",
+      "epub": "books/huberman/2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar.epub",
+      "sha256": "78e53ab9f78259c8"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr",
+      "date": "2026-10-12",
+      "title": "How Food Choices Shape Memory, Cognition & Cravings | Dr. Scott Kanoski",
+      "epub": "books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.epub",
+      "sha256": "7e6185ece52139d3"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir",
+      "date": "2026-10-05",
+      "title": "Bringing Extinct Species Back to Life | Dr. Beth Shapiro",
+      "epub": "books/huberman/2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir.epub",
+      "sha256": "9ad8d43725ecfcc7"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-09-28-what-humans-animals-plants-tell-us-about-consciousne",
+      "date": "2026-09-28",
+      "title": "What Humans, Animals & Plants Tell Us About Consciousness | Michael Pollan",
+      "epub": "books/huberman/2026-09-28-what-humans-animals-plants-tell-us-about-consciousne.epub",
+      "sha256": "570f6b95faf921ba"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp",
+      "date": "2026-09-21",
+      "title": "Best Tools for Gut Health & Weight Loss | Dr. Chris Thompson",
+      "epub": "books/huberman/2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp.epub",
+      "sha256": "fb716f48b9eb3dcb"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-09-14-the-art-of-true-happiness-dr-arthur-brooks",
+      "date": "2026-09-14",
+      "title": "The Art of True Happiness | Dr. Arthur Brooks",
+      "epub": "books/huberman/2026-09-14-the-art-of-true-happiness-dr-arthur-brooks.epub",
+      "sha256": "4309299b0f184081"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru",
+      "date": "2026-09-07",
+      "title": "How Mitochondria Control Your Metabolism | Dr. Jared Rutter",
+      "epub": "books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.epub",
+      "sha256": "c029345a4a825257"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-08-31-how-to-accelerate-learning-improve-education-joe-lie",
+      "date": "2026-08-31",
+      "title": "How to Accelerate Learning & Improve Education | Joe Liemandt",
+      "epub": "books/huberman/2026-08-31-how-to-accelerate-learning-improve-education-joe-lie.epub",
+      "sha256": "89bbd442cad2fb75"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-08-24-how-to-improve-motivation-overcome-procrastination-d",
+      "date": "2026-08-24",
+      "title": "How to Improve Motivation & Overcome Procrastination | Dr. Masud Husain",
+      "epub": "books/huberman/2026-08-24-how-to-improve-motivation-overcome-procrastination-d.epub",
+      "sha256": "ab3938a6c354972b"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion",
+      "date": "2026-08-17",
+      "title": "Neuroscience of Emotions & Tools for Improving Emotion Regulation | Dr. Ralph Adolphs",
+      "epub": "books/huberman/2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion.epub",
+      "sha256": "6b3fb0190f9d3c66"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani",
+      "date": "2026-08-10",
+      "title": "Using AI to Increase Your Intelligence & Enrich Humanity | Dr. Fei-Fei Li",
+      "epub": "books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.epub",
+      "sha256": "ed45d6a2f6dea421"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2024-08-26-optimal-protocols-for-studying-learning",
+      "date": "2024-08-26",
+      "title": "Optimal Protocols for Studying & Learning",
+      "epub": "books/huberman/2024-08-26-optimal-protocols-for-studying-learning.epub",
+      "sha256": "2907ee78c437e4de"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-12-05-using-caffeine-to-optimize-mental-physical-performan",
+      "date": "2022-12-05",
+      "title": "Using Caffeine to Optimize Mental & Physical Performance",
+      "epub": "books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.epub",
+      "sha256": "a6c3580f755746b2"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-10-31-how-meditation-works-science-based-effective-meditat",
+      "date": "2022-10-31",
+      "title": "How Meditation Works & Science-Based Effective Meditations",
+      "epub": "books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.epub",
+      "sha256": "d313092b8cc5692d"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-08-22-what-alcohol-does-to-your-body-brain-health",
+      "date": "2022-08-22",
+      "title": "What Alcohol Does to Your Body, Brain & Health",
+      "epub": "books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.epub",
+      "sha256": "95fe9a81e14fb5f2"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor",
+      "date": "2022-04-04",
+      "title": "Using Deliberate Cold Exposure for Health and Performance",
+      "epub": "books/huberman/2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor.epub",
+      "sha256": "b8623e33749edea0"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-01-17-the-science-of-setting-achieving-goals",
+      "date": "2022-01-17",
+      "title": "The Science of Setting & Achieving Goals",
+      "epub": "books/huberman/2022-01-17-the-science-of-setting-achieving-goals.epub",
+      "sha256": "470c6946a18db052"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2022-01-03-the-science-of-making-breaking-habits",
+      "date": "2022-01-03",
+      "title": "The Science of Making & Breaking Habits",
+      "epub": "books/huberman/2022-01-03-the-science-of-making-breaking-habits.epub",
+      "sha256": "867edec4b5dada11"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los",
+      "date": "2021-10-11",
+      "title": "Effects of Fasting & Time Restricted Eating on Fat Loss & Health",
+      "epub": "books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.epub",
+      "sha256": "c00d740a52ab3766"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-09-27-controlling-your-dopamine-for-motivation-focus-satis",
+      "date": "2021-09-27",
+      "title": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "epub": "books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.epub",
+      "sha256": "b1da6ab7489c90e6"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-09-13-adhd-how-anyone-can-improve-their-focus",
+      "date": "2021-09-13",
+      "title": "ADHD & How Anyone Can Improve Their Focus",
+      "epub": "books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.epub",
+      "sha256": "6116f97cbf9ad2c0"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-05-31-science-of-muscle-growth-increasing-strength-muscula",
+      "date": "2021-05-31",
+      "title": "Science of Muscle Growth, Increasing Strength & Muscular Recovery",
+      "epub": "books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.epub",
+      "sha256": "095a9f95ea44a07a"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-05-24-how-to-lose-fat-with-science-based-tools",
+      "date": "2021-05-24",
+      "title": "How to Lose Fat with Science-Based Tools",
+      "epub": "books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.epub",
+      "sha256": "8c03c493ea413224"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-03-08-tools-for-managing-stress-anxiety",
+      "date": "2021-03-08",
+      "title": "Tools for Managing Stress & Anxiety",
+      "epub": "books/huberman/2021-03-08-tools-for-managing-stress-anxiety.epub",
+      "sha256": "6d915a2f241519b0"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-02-22-optimize-your-learning-creativity-with-science-based",
+      "date": "2021-02-22",
+      "title": "Optimize Your Learning & Creativity with Science-Based Tools",
+      "epub": "books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.epub",
+      "sha256": "c01102fe5f0357b4"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2021-01-11-master-your-sleep-be-more-alert-when-awake",
+      "date": "2021-01-11",
+      "title": "Master Your Sleep & Be More Alert When Awake",
+      "epub": "books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.epub",
+      "sha256": "a0c9822ba6232510"
     }
   ]
 }

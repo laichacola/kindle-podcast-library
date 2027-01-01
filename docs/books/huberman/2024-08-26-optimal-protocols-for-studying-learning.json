@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2024-08-26-optimal-protocols-for-studying-learning",
+  "title": "Optimal Protocols for Studying & Learning",
+  "book_title": "[2024-08-26] Optimal Protocols for Studying & Learning",
+  "date": "2024-08-26",
+  "duration": "1h 41m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Habits & Performance",
+    "Sleep & Circadian",
+    "Dopamine & Focus"
+  ],
+  "summary": "從「對抗遺忘」重新定義學習科學，整合百多年測試效應研究（STTT 遠勝反覆重讀）、頂尖學生習慣、5-30 秒海馬體高速重播微停頓（Gap Effects）、首夜睡眠與交錯學習完整指南。",
+  "episode_link": "https://www.youtube.com/watch?v=ddq8JIMhz7c",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581d99f4ac43807157553",
+  "edited": "2026-12-26T09:05:07.623Z",
+  "epub": "books/huberman/2024-08-26-optimal-protocols-for-studying-learning.epub",
+  "cover": "books/huberman/2024-08-26-optimal-protocols-for-studying-learning.png",
+  "sha256": "2907ee78c437e4de"
+}

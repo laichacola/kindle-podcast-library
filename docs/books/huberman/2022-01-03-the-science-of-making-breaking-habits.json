@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2022-01-03-the-science-of-making-breaking-habits",
+  "title": "The Science of Making & Breaking Habits",
+  "book_title": "[2022-01-03] The Science of Making & Breaking Habits",
+  "date": "2022-01-03",
+  "duration": "1h 51m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Habits & Performance",
+    "Neuroplasticity & Brain",
+    "Dopamine & Focus"
+  ],
+  "summary": "基於基底核、背外側紋狀體與神經遞質晝夜變化，提出 6 套建立好習慣與戒除壞習慣嘅科學工具，打破 21 日迷思並提供完整 3-Phase 每日執行框架。",
+  "episode_link": "https://www.youtube.com/watch?v=Wcs2PFz5q6g",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581fab649c5dd7752edce",
+  "edited": "2026-12-26T08:49:18.824Z",
+  "epub": "books/huberman/2022-01-03-the-science-of-making-breaking-habits.epub",
+  "cover": "books/huberman/2022-01-03-the-science-of-making-breaking-habits.png",
+  "sha256": "867edec4b5dada11"
+}

@@ -1,0 +1,22 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani",
+  "title": "Using AI to Increase Your Intelligence & Enrich Humanity | Dr. Fei-Fei Li",
+  "book_title": "[2026-08-10] Using AI to Increase Your Intelligence & Enrich Humanity | Dr. Fei-Fei Li",
+  "date": "2026-08-10",
+  "duration": "2h 8m",
+  "guest": "Dr. Fei-Fei Li",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Habits & Performance"
+  ],
+  "summary": "「AI 教母」李飛飛從視覺演化與 ImageNet 講到 World Labs 空間智能，剖析 AI 無法觸及嘅人類私密主觀體驗，並提出以「人類主體性（Agency）」為核心嘅 AI 學習、教育與人機協作原則。",
+  "episode_link": "https://www.youtube.com/watch?v=N5AQFYtqx8Q",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581b9af8cf4f58c4a7ac9",
+  "edited": "2026-12-26T08:33:49.688Z",
+  "epub": "books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.epub",
+  "cover": "books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.png",
+  "sha256": "ed45d6a2f6dea421"
+}

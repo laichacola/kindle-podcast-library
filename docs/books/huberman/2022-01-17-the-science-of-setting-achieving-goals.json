@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2022-01-17-the-science-of-setting-achieving-goals",
+  "title": "The Science of Setting & Achieving Goals",
+  "book_title": "[2022-01-17] The Science of Setting & Achieving Goals",
+  "date": "2022-01-17",
+  "duration": "1h 54m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Habits & Performance",
+    "Dopamine & Focus",
+    "Neuroplasticity & Brain"
+  ],
+  "summary": "揭示人類目標追求嘅單一核心神經迴路，推翻盲目幻想成功嘅迷思，提供 85% 難度法則、30-60 秒視覺聚焦、預演失敗、間歇獎勵及 Space-Time Bridging 等實戰工具。",
+  "episode_link": "https://www.youtube.com/watch?v=t1F7EEGPQwo",
+  "notion_url": "https://app.notion.com/p/442199fbcc758123b7edcfe25ed6e657",
+  "edited": "2026-12-26T09:05:07.623Z",
+  "epub": "books/huberman/2022-01-17-the-science-of-setting-achieving-goals.epub",
+  "cover": "books/huberman/2022-01-17-the-science-of-setting-achieving-goals.png",
+  "sha256": "470c6946a18db052"
+}

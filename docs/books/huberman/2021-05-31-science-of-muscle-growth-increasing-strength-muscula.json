@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-05-31-science-of-muscle-growth-increasing-strength-muscula",
+  "title": "Science of Muscle Growth, Increasing Strength & Muscular Recovery",
+  "book_title": "[2021-05-31] Science of Muscle Growth, Increasing Strength & Muscular Recovery",
+  "date": "2021-05-31",
+  "duration": "2h 4m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Fitness & Longevity",
+    "Neuroplasticity & Brain",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "從神經系統支配肌肉嘅底層原理出發，完整拆解增肌與增力嘅負重組數法則、Lactate 對大腦器官嘅益處、恢復測試指標，以及會削弱增肌效果嘅常見禁忌。",
+  "episode_link": "https://www.youtube.com/watch?v=XLr2RKoD-oY",
+  "notion_url": "https://app.notion.com/p/442199fbcc75812fb959cc247f91d8c0",
+  "edited": "2026-12-26T08:49:18.824Z",
+  "epub": "books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.epub",
+  "cover": "books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.png",
+  "sha256": "095a9f95ea44a07a"
+}

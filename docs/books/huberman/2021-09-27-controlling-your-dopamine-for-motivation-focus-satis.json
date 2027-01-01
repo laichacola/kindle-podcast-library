@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-09-27-controlling-your-dopamine-for-motivation-focus-satis",
+  "title": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+  "book_title": "[2021-09-27] Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+  "date": "2021-09-27",
+  "duration": "2h 17m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Dopamine & Focus",
+    "Neuroplasticity & Brain",
+    "Habits & Performance"
+  ],
+  "summary": "Huberman Lab 歷來最爆單集之一，徹底拆解多巴胺基線（tonic）與峰值（phasic）及苦樂天平機制，解釋點解疊加刺激會掏空動力，並給出冷水、間歇性獎賞同成長思維等 14 項控管工具。",
+  "episode_link": "https://www.youtube.com/watch?v=QmOF0crdyRU",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581bca731c1f1dc743144",
+  "edited": "2026-12-26T08:40:06.565Z",
+  "epub": "books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.epub",
+  "cover": "books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.png",
+  "sha256": "b1da6ab7489c90e6"
+}

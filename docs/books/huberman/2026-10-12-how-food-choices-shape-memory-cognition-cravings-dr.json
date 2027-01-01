@@ -1,0 +1,22 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr",
+  "title": "How Food Choices Shape Memory, Cognition & Cravings | Dr. Scott Kanoski",
+  "book_title": "[2026-10-12] How Food Choices Shape Memory, Cognition & Cravings | Dr. Scott Kanoski",
+  "date": "2026-10-12",
+  "duration": "2h 2m",
+  "guest": "Dr. Scott Kanoski",
+  "topics": [
+    "Nutrition & Metabolism",
+    "Neuroplasticity & Brain"
+  ],
+  "summary": "USC 神經科學家 Scott Kanoski 揭示海馬體透過迷走神經與乙醯膽鹼將每餐歸檔以調控飢餓感，拆解高糖、AGEs 同腸道菌群點樣損害記憶，並分享餐前記憶回想與運動補救方案。",
+  "episode_link": "https://www.youtube.com/watch?v=PXHRYbr3mp4",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581a2949bf97ae93aa156",
+  "edited": "2026-12-26T08:35:26.801Z",
+  "epub": "books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.epub",
+  "cover": "books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.png",
+  "sha256": "7e6185ece52139d3"
+}

@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2022-08-22-what-alcohol-does-to-your-body-brain-health",
+  "title": "What Alcohol Does to Your Body, Brain & Health",
+  "book_title": "[2022-08-22] What Alcohol Does to Your Body, Brain & Health",
+  "date": "2022-08-22",
+  "duration": "2h 1m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Nutrition & Metabolism",
+    "Hormones & Immune",
+    "Sleep & Circadian"
+  ],
+  "summary": "Huberman 徹底拆解乙醇與劇毒乙醛點樣穿透血腦屏障、縮薄大腦新皮層、拉高清醒時基線皮質醇、破壞腸道菌群同增加乳癌等致癌風險，並整理科學減害與宿醉處理原則。",
+  "episode_link": "https://www.youtube.com/watch?v=DkS1pkKpILY",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581b5be37dbd8ef5d7a4f",
+  "edited": "2026-12-26T08:40:06.565Z",
+  "epub": "books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.epub",
+  "cover": "books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.png",
+  "sha256": "95fe9a81e14fb5f2"
+}

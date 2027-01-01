@@ -1,0 +1,22 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru",
+  "title": "How Mitochondria Control Your Metabolism | Dr. Jared Rutter",
+  "book_title": "[2026-09-07] How Mitochondria Control Your Metabolism | Dr. Jared Rutter",
+  "date": "2026-09-07",
+  "duration": "2h 4m",
+  "guest": "Dr. Jared Rutter",
+  "topics": [
+    "Nutrition & Metabolism",
+    "Fitness & Longevity"
+  ],
+  "summary": "生物化學家 Jared Rutter 打破「細胞發電廠」迷思，透過 MPC1/MPC2 發現解析粒線體點樣控制細胞「產能（ATP）vs 建構（Biomass）」抉擇，從而驅動心臟衰竭、癌症 Warburg effect 同細胞老化。",
+  "episode_link": "https://www.youtube.com/watch?v=bv56Cuq-fyY",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581a1a9d5cd479bc431c3",
+  "edited": "2026-12-26T08:33:49.688Z",
+  "epub": "books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.epub",
+  "cover": "books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.png",
+  "sha256": "c029345a4a825257"
+}

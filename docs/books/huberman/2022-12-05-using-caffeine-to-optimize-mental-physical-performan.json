@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2022-12-05-using-caffeine-to-optimize-mental-physical-performan",
+  "title": "Using Caffeine to Optimize Mental & Physical Performance",
+  "book_title": "[2022-12-05] Using Caffeine to Optimize Mental & Physical Performance",
+  "date": "2022-12-05",
+  "duration": "2h 22m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Dopamine & Focus",
+    "Sleep & Circadian",
+    "Habits & Performance",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "深入解析咖啡因作為潛意識強化劑、D2/D3 受體上調劑與腺苷拮抗劑嘅作用，提供按體重劑量、90-120 分鐘延遲窗口、學習後記憶強化與運動週期化全攻略。",
+  "episode_link": "https://www.youtube.com/watch?v=iw97uvIge7c",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581528ceacbd9318b81a4",
+  "edited": "2026-12-26T08:49:18.824Z",
+  "epub": "books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.epub",
+  "cover": "books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.png",
+  "sha256": "a6c3580f755746b2"
+}

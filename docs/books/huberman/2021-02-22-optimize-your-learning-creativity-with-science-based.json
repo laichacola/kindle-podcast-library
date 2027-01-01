@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-02-22-optimize-your-learning-creativity-with-science-based",
+  "title": "Optimize Your Learning & Creativity with Science-Based Tools",
+  "book_title": "[2021-02-22] Optimize Your Learning & Creativity with Science-Based Tools",
+  "date": "2021-02-22",
+  "duration": "1h 30m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Neuroplasticity & Brain",
+    "Dopamine & Focus",
+    "Sleep & Circadian",
+    "Habits & Performance"
+  ],
+  "summary": "結合 24 小時自主神經喚醒節律與基底核 Go/No-Go 迴路，系統拆解如何利用晨光、延遲咖啡因、靜音法則、90 分鐘專注塊、下午 NSDR、飲食配搭與兩段式創意法最佳化腦力。",
+  "episode_link": "https://www.youtube.com/watch?v=uuP-1ioh4LY",
+  "notion_url": "https://app.notion.com/p/442199fbcc758120a981fab6b5a6e47c",
+  "edited": "2026-12-26T09:05:07.623Z",
+  "epub": "books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.epub",
+  "cover": "books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.png",
+  "sha256": "c01102fe5f0357b4"
+}

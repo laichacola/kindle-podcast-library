@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los",
+  "title": "Effects of Fasting & Time Restricted Eating on Fat Loss & Health",
+  "book_title": "[2021-10-11] Effects of Fasting & Time Restricted Eating on Fat Loss & Health",
+  "date": "2021-10-11",
+  "duration": "2h 26m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Nutrition & Metabolism",
+    "Fitness & Longevity",
+    "Sleep & Circadian"
+  ],
+  "summary": "Huberman 系統拆解間歇性斷食與限時進食（TRE）點樣校準全身 80% 晝夜節律基因、改善脂肪肝與腦部睡眠排毒，揭開 8 小時窗口由來並提供起床後 1 小時／睡前 2–3 小時不進食嘅黃金協議。",
+  "episode_link": "https://www.youtube.com/watch?v=9tRohh0gErM",
+  "notion_url": "https://app.notion.com/p/442199fbcc758168ab0adf5bf2c8fb7d",
+  "edited": "2026-12-26T08:40:06.565Z",
+  "epub": "books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.epub",
+  "cover": "books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.png",
+  "sha256": "c00d740a52ab3766"
+}

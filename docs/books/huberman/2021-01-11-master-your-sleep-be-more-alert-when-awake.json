@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-01-11-master-your-sleep-be-more-alert-when-awake",
+  "title": "Master Your Sleep & Be More Alert When Awake",
+  "book_title": "[2021-01-11] Master Your Sleep & Be More Alert When Awake",
+  "date": "2021-01-11",
+  "duration": "1h 22m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Sleep & Circadian",
+    "Neuroplasticity & Brain",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "系統拆解 Adenosine 與 Circadian Rhythm 點樣主宰睡眠與日間警覺度，提供由早晨陽光、黃昏光線、夜間避光、NSDR 到補充劑嘅完整睡眠校準方案。",
+  "episode_link": "https://www.youtube.com/watch?v=nm1TxQj9IsQ",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581b4b106faeaf09c2b0c",
+  "edited": "2026-12-26T08:49:18.824Z",
+  "epub": "books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.epub",
+  "cover": "books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.png",
+  "sha256": "a0c9822ba6232510"
+}

@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-09-13-adhd-how-anyone-can-improve-their-focus",
+  "title": "ADHD & How Anyone Can Improve Their Focus",
+  "book_title": "[2021-09-13] ADHD & How Anyone Can Improve Their Focus",
+  "date": "2021-09-13",
+  "duration": "2h 18m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Dopamine & Focus",
+    "Neuroplasticity & Brain",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "Huberman 拆解多巴胺如何作為指揮家協調預設模式網絡（DMN）與任務網絡，解釋 ADHD 過度專注、眨眼與時間感機制，並系統梳理 17 分鐘專注練習、手機限時、Omega-3 與處方藥利弊。",
+  "episode_link": "https://www.youtube.com/watch?v=hFL6qRIJZ_Y",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581918de5d9ef5d8a119e",
+  "edited": "2026-12-26T08:40:06.565Z",
+  "epub": "books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.epub",
+  "cover": "books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.png",
+  "sha256": "6116f97cbf9ad2c0"
+}

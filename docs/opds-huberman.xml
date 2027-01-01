@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:kindle-podcast-library:huberman</id>
   <title>Huberman Lab Summaries</title>
-  <updated>2027-01-01T01:12:06Z</updated>
+  <updated>2027-01-01T01:18:36Z</updated>
   <author><name>Notion Podcast Library</name></author>
   <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-huberman.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -55,5 +55,315 @@
     <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.png" type="image/png"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.png" type="image/png"/>
     <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-30-male-and-female-differences-in-memory-dr-larry-cahil.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-23] Access the Power of Now to Experience Life More Fully | Eckhart Tolle</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-23-access-the-power-of-now-to-experience-life-more-full</id>
+    <updated>2026-12-26T08:17:32.952Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 6m · Eckhart Tolle (Spiritual Teacher &amp; Author of The Power of Now)] Eckhart Tolle 現場帶 Huberman 實測三個當下覺察工具（無標籤感官落地、聆聽自然靜默、先接納後行動），拆解 ego 如何靠對立面維持存在，並將人生挑戰重新框定為意識成長嘅必要負重。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-23-access-the-power-of-now-to-experience-life-more-full.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-23-access-the-power-of-now-to-experience-life-more-full.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-23-access-the-power-of-now-to-experience-life-more-full.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-16] Mushrooms for the Mind &amp; Immune System | Paul Stamets</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets</id>
+    <updated>2026-12-26T08:19:07.905Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 29m · Paul Stamets (Mycologist &amp; Founder, Host Defense)] 真菌學家 Paul Stamets 詳解菌絲體免疫調節機制，引用 Agarikon＋Turkey Tail 令 COVID 疫苗抗體增至 3 倍及縮短病程 5.1 天嘅 Phase 1 數據，剖析 H5N1 生物安全風險與 Stamets Stack 微劑量邏輯。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-09] Overcome Addictions &amp; Obsessions of All Kinds | Dr. Anna Lembke</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna</id>
+    <updated>2026-12-26T08:19:07.905Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 17m · Dr. Anna Lembke, MD (Chief of Addiction Medicine, Stanford University)] 史丹福成癮醫學主任 Anna Lembke 指出嚴重成癮本質係對「控制感」上癮，拆解苦樂天秤、30 日多巴胺重置實驗（第 3–4 週約 80% 好轉）、PAG 與臣服機制，以及 GLP-1 與臨床 ketamine 在戒癮中嘅定位。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-02] Access the Sublime &amp; Live Your Best Life | Robert Greene</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-02-access-the-sublime-live-your-best-life-robert-greene</id>
+    <updated>2026-12-26T08:19:07.905Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 19m · Robert Greene (Author of Mastery, The 48 Laws of Power &amp; The Law of the Sublime)] 作家 Robert Greene 中風後與 Huberman 探討如何靠訓練注意力打破大腦日常過濾膜、觸及「崇高感（The Sublime）」，提出 Gurdjieff 專注法、40 分鐘晨間冥想、手寫慢思考與童年火花尋回人生使命等實操練習。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-02-access-the-sublime-live-your-best-life-robert-greene.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-02-access-the-sublime-live-your-best-life-robert-greene.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-02-access-the-sublime-live-your-best-life-robert-greene.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-10-26] Unlocking Persistent Motivation &amp; Extreme Resilience | Ross Edgley</title>
+    <id>urn:kindle-podcast-library:huberman:2026-10-26-unlocking-persistent-motivation-extreme-resilience-r</id>
+    <updated>2026-12-26T08:19:07.905Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 44m · Ross Edgley (British Ultra-Endurance Athlete, Sports Scientist &amp; Author)] 極限泳手 Ross Edgley 與 Huberman 建構「多輻條動機輪」，結合 aMCC、前額葉管狀測試與 Central Governor 理論，拆解如何輪換正負情緒燃料、用視覺切換調節壓力，及以大重量肌力儲備與抗疲勞補劑突破極限。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-26-unlocking-persistent-motivation-extreme-resilience-r.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-26-unlocking-persistent-motivation-extreme-resilience-r.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-26-unlocking-persistent-motivation-extreme-resilience-r.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-10-19] What Makes Great Leaders &amp; How to Live an Extraordinary Life | Dr. Jared Diamond</title>
+    <id>urn:kindle-podcast-library:huberman:2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar</id>
+    <updated>2026-12-26T08:19:07.905Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 54m · Dr. Jared Diamond, PhD (Pulitzer Prize-winning Historian, Biologist &amp; Professor, UCLA)] 89 歲普立茲獎得主 Jared Diamond 用自然實驗與 ANOVA 證實魅力非領袖必需、CEO／教練僅解釋約 15%–30% 成敗（70% 屬環境與隨機），並分享學識 13 種語言、條件預期壽命與揀選事業嘅三重測試。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-19-what-makes-great-leaders-how-to-live-an-extraordinar.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-10-12] How Food Choices Shape Memory, Cognition &amp; Cravings | Dr. Scott Kanoski</title>
+    <id>urn:kindle-podcast-library:huberman:2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr</id>
+    <updated>2026-12-26T08:35:26.801Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 2m · Dr. Scott Kanoski] USC 神經科學家 Scott Kanoski 揭示海馬體透過迷走神經與乙醯膽鹼將每餐歸檔以調控飢餓感，拆解高糖、AGEs 同腸道菌群點樣損害記憶，並分享餐前記憶回想與運動補救方案。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-12-how-food-choices-shape-memory-cognition-cravings-dr.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-10-05] Bringing Extinct Species Back to Life | Dr. Beth Shapiro</title>
+    <id>urn:kindle-podcast-library:huberman:2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir</id>
+    <updated>2026-12-26T08:35:26.801Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 15m · Dr. Beth Shapiro] Colossal Biosciences 首席科學官 Beth Shapiro 拆解古 DNA 極限、恐狼 20 項安全基因編輯、黑足雪貂冷凍組織複製同 CRISPR 個人化醫療突破，並反思點樣用去滅絕科技反哺現存瀕危物種保育。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-10-05-bringing-extinct-species-back-to-life-dr-beth-shapir.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-09-28] What Humans, Animals &amp; Plants Tell Us About Consciousness | Michael Pollan</title>
+    <id>urn:kindle-podcast-library:huberman:2026-09-28-what-humans-animals-plants-tell-us-about-consciousne</id>
+    <updated>2026-12-26T08:35:26.801Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 3m · Michael Pollan] 作家 Michael Pollan 橫跨植物感知、微生物共生、腦幹穩態感受同迷走神經探索意識本質，剖析 AI 為何缺席主觀感受，並分享 3 個月戒咖啡因基線實驗與迷幻藥臨床風險。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-28-what-humans-animals-plants-tell-us-about-consciousne.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-28-what-humans-animals-plants-tell-us-about-consciousne.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-28-what-humans-animals-plants-tell-us-about-consciousne.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-09-21] Best Tools for Gut Health &amp; Weight Loss | Dr. Chris Thompson</title>
+    <id>urn:kindle-podcast-library:huberman:2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp</id>
+    <updated>2026-12-26T08:35:26.801Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 28m · Dr. Chris Thompson] 哈佛腸胃科權威 Chris Thompson 詳解纖維、丁酸同腸道屏障如何決定代謝健康，指出空腹胰島素與 CGM 比 HbA1c 更早示警，並提出 GLP-1 必須配合阻力訓練、有氧同微創多模態治療先能對抗復胖與肌少。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-21-best-tools-for-gut-health-weight-loss-dr-chris-thomp.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-09-14] The Art of True Happiness | Dr. Arthur Brooks</title>
+    <id>urn:kindle-podcast-library:huberman:2026-09-14-the-art-of-true-happiness-dr-arthur-brooks</id>
+    <updated>2026-12-26T08:35:26.801Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 50m · Dr. Arthur Brooks] 哈佛幸福學者 Arthur Brooks 拆解幸福三大營養素（享受、滿足感、意義）點解截然不同於廉價快感，並提出三段無手機防線、真正閒暇、四大世俗偶像檢視與人生意義三問等可執行協議。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-14-the-art-of-true-happiness-dr-arthur-brooks.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-14-the-art-of-true-happiness-dr-arthur-brooks.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-14-the-art-of-true-happiness-dr-arthur-brooks.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-09-07] How Mitochondria Control Your Metabolism | Dr. Jared Rutter</title>
+    <id>urn:kindle-podcast-library:huberman:2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru</id>
+    <updated>2026-12-26T08:33:49.688Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 4m · Dr. Jared Rutter] 生物化學家 Jared Rutter 打破「細胞發電廠」迷思，透過 MPC1/MPC2 發現解析粒線體點樣控制細胞「產能（ATP）vs 建構（Biomass）」抉擇，從而驅動心臟衰竭、癌症 Warburg effect 同細胞老化。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-09-07-how-mitochondria-control-your-metabolism-dr-jared-ru.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-08-31] How to Accelerate Learning &amp; Improve Education | Joe Liemandt</title>
+    <id>urn:kindle-podcast-library:huberman:2026-08-31-how-to-accelerate-learning-improve-education-joe-lie</id>
+    <updated>2026-12-26T08:33:49.688Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 34m · Joe Liemandt] Alpha School 校長 Joe Liemandt 分享點樣用 AI 個人化診斷同精通學習法（Mastery Learning）解決 Bloom 2-Sigma 難題，每日 2 小時完成核心學業並達全國 Top 1%，同時點出 MIT RCT 獨立驗證進展。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-31-how-to-accelerate-learning-improve-education-joe-lie.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-31-how-to-accelerate-learning-improve-education-joe-lie.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-31-how-to-accelerate-learning-improve-education-joe-lie.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-08-24] How to Improve Motivation &amp; Overcome Procrastination | Dr. Masud Husain</title>
+    <id>urn:kindle-podcast-library:huberman:2026-08-24-how-to-improve-motivation-overcome-procrastination-d</id>
+    <updated>2026-12-26T08:33:49.688Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 21m · Dr. Masud Husain] 牛津神經科教授 Masud Husain 透過基底核中風個案與 fMRI 實驗，拆解大腦「努力 vs 回報」神經經濟運算、四類冷漠與多巴胺迴路，提供降低啟動阻力同克服拖延嘅實戰工具。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-24-how-to-improve-motivation-overcome-procrastination-d.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-24-how-to-improve-motivation-overcome-procrastination-d.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-24-how-to-improve-motivation-overcome-procrastination-d.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-08-17] Neuroscience of Emotions &amp; Tools for Improving Emotion Regulation | Dr. Ralph Adolphs</title>
+    <id>urn:kindle-podcast-library:huberman:2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion</id>
+    <updated>2026-12-26T08:33:49.688Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 10m · Dr. Ralph Adolphs] 加州理工神經科學家 Ralph Adolphs 以四大功能特徵（優先權、效價、可擴展性、持續性）重新定義情緒，破除表情解讀與身體儲藏情緒迷思，並分享冰浴同 5 分鐘靜心過渡等情緒調節工具。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-17-neuroscience-of-emotions-tools-for-improving-emotion.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-08-10] Using AI to Increase Your Intelligence &amp; Enrich Humanity | Dr. Fei-Fei Li</title>
+    <id>urn:kindle-podcast-library:huberman:2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani</id>
+    <updated>2026-12-26T08:33:49.688Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 8m · Dr. Fei-Fei Li] 「AI 教母」李飛飛從視覺演化與 ImageNet 講到 World Labs 空間智能，剖析 AI 無法觸及嘅人類私密主觀體驗，並提出以「人類主體性（Agency）」為核心嘅 AI 學習、教育與人機協作原則。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-08-10-using-ai-to-increase-your-intelligence-enrich-humani.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2024-08-26] Optimal Protocols for Studying &amp; Learning</title>
+    <id>urn:kindle-podcast-library:huberman:2024-08-26-optimal-protocols-for-studying-learning</id>
+    <updated>2026-12-26T09:05:07.623Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 41m · Andrew Huberman (Solo)] 從「對抗遺忘」重新定義學習科學，整合百多年測試效應研究（STTT 遠勝反覆重讀）、頂尖學生習慣、5-30 秒海馬體高速重播微停頓（Gap Effects）、首夜睡眠與交錯學習完整指南。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2024-08-26-optimal-protocols-for-studying-learning.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2024-08-26-optimal-protocols-for-studying-learning.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2024-08-26-optimal-protocols-for-studying-learning.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-12-05] Using Caffeine to Optimize Mental &amp; Physical Performance</title>
+    <id>urn:kindle-podcast-library:huberman:2022-12-05-using-caffeine-to-optimize-mental-physical-performan</id>
+    <updated>2026-12-26T08:49:18.824Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 22m · Andrew Huberman (Solo)] 深入解析咖啡因作為潛意識強化劑、D2/D3 受體上調劑與腺苷拮抗劑嘅作用，提供按體重劑量、90-120 分鐘延遲窗口、學習後記憶強化與運動週期化全攻略。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-12-05-using-caffeine-to-optimize-mental-physical-performan.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-10-31] How Meditation Works &amp; Science-Based Effective Meditations</title>
+    <id>urn:kindle-podcast-library:huberman:2022-10-31-how-meditation-works-science-based-effective-meditat</id>
+    <updated>2026-12-26T08:40:06.565Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 26m · Andrew Huberman (Solo)] Huberman 以左背外側前額葉、ACC 與腦島拆解冥想神經機制，打破「冥想得一種」迷思，提供按內外感受偏向揀選練習、呼吸調控、NSDR 補休及五步時空橋接冥想（STB）協議。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-08-22] What Alcohol Does to Your Body, Brain &amp; Health</title>
+    <id>urn:kindle-podcast-library:huberman:2022-08-22-what-alcohol-does-to-your-body-brain-health</id>
+    <updated>2026-12-26T08:40:06.565Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 1m · Andrew Huberman (Solo)] Huberman 徹底拆解乙醇與劇毒乙醛點樣穿透血腦屏障、縮薄大腦新皮層、拉高清醒時基線皮質醇、破壞腸道菌群同增加乳癌等致癌風險，並整理科學減害與宿醉處理原則。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-08-22-what-alcohol-does-to-your-body-brain-health.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-04-04] Using Deliberate Cold Exposure for Health and Performance</title>
+    <id>urn:kindle-podcast-library:huberman:2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor</id>
+    <updated>2026-12-26T09:05:07.623Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 15m · Andrew Huberman (Solo)] 完整拆解刻意低溫暴露點樣大幅提升多巴胺與心理韌性、啟動棕色脂肪代謝（每週 11 分鐘法則與 Søberg 原則），以及利用手掌無毛皮膚降溫突破運動表現與安全禁忌。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-04-04-using-deliberate-cold-exposure-for-health-and-perfor.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-01-17] The Science of Setting &amp; Achieving Goals</title>
+    <id>urn:kindle-podcast-library:huberman:2022-01-17-the-science-of-setting-achieving-goals</id>
+    <updated>2026-12-26T09:05:07.623Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 54m · Andrew Huberman (Solo)] 揭示人類目標追求嘅單一核心神經迴路，推翻盲目幻想成功嘅迷思，提供 85% 難度法則、30-60 秒視覺聚焦、預演失敗、間歇獎勵及 Space-Time Bridging 等實戰工具。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-17-the-science-of-setting-achieving-goals.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-17-the-science-of-setting-achieving-goals.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-17-the-science-of-setting-achieving-goals.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2022-01-03] The Science of Making &amp; Breaking Habits</title>
+    <id>urn:kindle-podcast-library:huberman:2022-01-03-the-science-of-making-breaking-habits</id>
+    <updated>2026-12-26T08:49:18.824Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 51m · Andrew Huberman (Solo)] 基於基底核、背外側紋狀體與神經遞質晝夜變化，提出 6 套建立好習慣與戒除壞習慣嘅科學工具，打破 21 日迷思並提供完整 3-Phase 每日執行框架。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-03-the-science-of-making-breaking-habits.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-03-the-science-of-making-breaking-habits.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2022-01-03-the-science-of-making-breaking-habits.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-10-11] Effects of Fasting &amp; Time Restricted Eating on Fat Loss &amp; Health</title>
+    <id>urn:kindle-podcast-library:huberman:2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los</id>
+    <updated>2026-12-26T08:40:06.565Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 26m · Andrew Huberman (Solo)] Huberman 系統拆解間歇性斷食與限時進食（TRE）點樣校準全身 80% 晝夜節律基因、改善脂肪肝與腦部睡眠排毒，揭開 8 小時窗口由來並提供起床後 1 小時／睡前 2–3 小時不進食嘅黃金協議。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-10-11-effects-of-fasting-time-restricted-eating-on-fat-los.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-09-27] Controlling Your Dopamine For Motivation, Focus &amp; Satisfaction</title>
+    <id>urn:kindle-podcast-library:huberman:2021-09-27-controlling-your-dopamine-for-motivation-focus-satis</id>
+    <updated>2026-12-26T08:40:06.565Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 17m · Andrew Huberman (Solo)] Huberman Lab 歷來最爆單集之一，徹底拆解多巴胺基線（tonic）與峰值（phasic）及苦樂天平機制，解釋點解疊加刺激會掏空動力，並給出冷水、間歇性獎賞同成長思維等 14 項控管工具。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-27-controlling-your-dopamine-for-motivation-focus-satis.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-09-13] ADHD &amp; How Anyone Can Improve Their Focus</title>
+    <id>urn:kindle-podcast-library:huberman:2021-09-13-adhd-how-anyone-can-improve-their-focus</id>
+    <updated>2026-12-26T08:40:06.565Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 18m · Andrew Huberman (Solo)] Huberman 拆解多巴胺如何作為指揮家協調預設模式網絡（DMN）與任務網絡，解釋 ADHD 過度專注、眨眼與時間感機制，並系統梳理 17 分鐘專注練習、手機限時、Omega-3 與處方藥利弊。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-09-13-adhd-how-anyone-can-improve-their-focus.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-05-31] Science of Muscle Growth, Increasing Strength &amp; Muscular Recovery</title>
+    <id>urn:kindle-podcast-library:huberman:2021-05-31-science-of-muscle-growth-increasing-strength-muscula</id>
+    <updated>2026-12-26T08:49:18.824Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 4m · Andrew Huberman (Solo)] 從神經系統支配肌肉嘅底層原理出發，完整拆解增肌與增力嘅負重組數法則、Lactate 對大腦器官嘅益處、恢復測試指標，以及會削弱增肌效果嘅常見禁忌。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-31-science-of-muscle-growth-increasing-strength-muscula.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-05-24] How to Lose Fat with Science-Based Tools</title>
+    <id>urn:kindle-podcast-library:huberman:2021-05-24-how-to-lose-fat-with-science-based-tools</id>
+    <updated>2026-12-26T08:49:18.824Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 54m · Andrew Huberman (Solo)] 從神經元直接支配脂肪組織釋放局部腎上腺素嘅機制出發，拆解減脂兩步曲（動員＋氧化）、NEAT 微動、冷水顫抖激活棕色脂肪、空腹訓練 90 分鐘法則及安全化合物指南。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-03-08] Tools for Managing Stress &amp; Anxiety</title>
+    <id>urn:kindle-podcast-library:huberman:2021-03-08-tools-for-managing-stress-anxiety</id>
+    <updated>2026-12-26T09:05:07.623Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 38m · Andrew Huberman (Solo)] 劃分短期、中期、長期三類壓力嘅生理利弊，提供實時降壓最強工具 Physiological Sigh、呼吸控心率法則、全景視覺壓力接種、社交抗壓及安全補充劑策略。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-03-08-tools-for-managing-stress-anxiety.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-03-08-tools-for-managing-stress-anxiety.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-03-08-tools-for-managing-stress-anxiety.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-02-22] Optimize Your Learning &amp; Creativity with Science-Based Tools</title>
+    <id>urn:kindle-podcast-library:huberman:2021-02-22-optimize-your-learning-creativity-with-science-based</id>
+    <updated>2026-12-26T09:05:07.623Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 30m · Andrew Huberman (Solo)] 結合 24 小時自主神經喚醒節律與基底核 Go/No-Go 迴路，系統拆解如何利用晨光、延遲咖啡因、靜音法則、90 分鐘專注塊、下午 NSDR、飲食配搭與兩段式創意法最佳化腦力。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-02-22-optimize-your-learning-creativity-with-science-based.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2021-01-11] Master Your Sleep &amp; Be More Alert When Awake</title>
+    <id>urn:kindle-podcast-library:huberman:2021-01-11-master-your-sleep-be-more-alert-when-awake</id>
+    <updated>2026-12-26T08:49:18.824Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[1h 22m · Andrew Huberman (Solo)] 系統拆解 Adenosine 與 Circadian Rhythm 點樣主宰睡眠與日間警覺度，提供由早晨陽光、黃昏光線、夜間避光、NSDR 到補充劑嘅完整睡眠校準方案。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2021-01-11-master-your-sleep-be-more-alert-when-awake.epub" type="application/epub+zip"/>
   </entry>
 </feed>

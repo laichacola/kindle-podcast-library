@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2022-10-31-how-meditation-works-science-based-effective-meditat",
+  "title": "How Meditation Works & Science-Based Effective Meditations",
+  "book_title": "[2022-10-31] How Meditation Works & Science-Based Effective Meditations",
+  "date": "2022-10-31",
+  "duration": "2h 26m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Mental Health & Stress",
+    "Neuroplasticity & Brain",
+    "Sleep & Circadian",
+    "Dopamine & Focus"
+  ],
+  "summary": "Huberman 以左背外側前額葉、ACC 與腦島拆解冥想神經機制，打破「冥想得一種」迷思，提供按內外感受偏向揀選練習、呼吸調控、NSDR 補休及五步時空橋接冥想（STB）協議。",
+  "episode_link": "https://www.youtube.com/watch?v=wTBSGgbIvsY",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581718ac9e6934d5ba34f",
+  "edited": "2026-12-26T08:40:06.565Z",
+  "epub": "books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.epub",
+  "cover": "books/huberman/2022-10-31-how-meditation-works-science-based-effective-meditat.png",
+  "sha256": "d313092b8cc5692d"
+}

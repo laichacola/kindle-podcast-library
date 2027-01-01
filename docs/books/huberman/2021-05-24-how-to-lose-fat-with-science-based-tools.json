@@ -1,0 +1,23 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-05-24-how-to-lose-fat-with-science-based-tools",
+  "title": "How to Lose Fat with Science-Based Tools",
+  "book_title": "[2021-05-24] How to Lose Fat with Science-Based Tools",
+  "date": "2021-05-24",
+  "duration": "1h 54m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Nutrition & Metabolism",
+    "Fitness & Longevity",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "從神經元直接支配脂肪組織釋放局部腎上腺素嘅機制出發，拆解減脂兩步曲（動員＋氧化）、NEAT 微動、冷水顫抖激活棕色脂肪、空腹訓練 90 分鐘法則及安全化合物指南。",
+  "episode_link": "https://www.youtube.com/watch?v=GqPGXG5TlZw",
+  "notion_url": "https://app.notion.com/p/442199fbcc7581a48ddfd80081de10f2",
+  "edited": "2026-12-26T08:49:18.824Z",
+  "epub": "books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.epub",
+  "cover": "books/huberman/2021-05-24-how-to-lose-fat-with-science-based-tools.png",
+  "sha256": "8c03c493ea413224"
+}

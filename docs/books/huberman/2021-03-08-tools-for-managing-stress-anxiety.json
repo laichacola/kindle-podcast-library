@@ -1,0 +1,24 @@
+{
+  "show": "huberman",
+  "show_name": "Huberman Lab Summaries",
+  "folder": "Huberman Lab",
+  "slug": "2021-03-08-tools-for-managing-stress-anxiety",
+  "title": "Tools for Managing Stress & Anxiety",
+  "book_title": "[2021-03-08] Tools for Managing Stress & Anxiety",
+  "date": "2021-03-08",
+  "duration": "1h 38m",
+  "guest": "Andrew Huberman (Solo)",
+  "topics": [
+    "Mental Health & Stress",
+    "Neuroplasticity & Brain",
+    "Hormones & Immune",
+    "Supplements & Pharmacology"
+  ],
+  "summary": "劃分短期、中期、長期三類壓力嘅生理利弊，提供實時降壓最強工具 Physiological Sigh、呼吸控心率法則、全景視覺壓力接種、社交抗壓及安全補充劑策略。",
+  "episode_link": "https://www.youtube.com/watch?v=ntfcfJ28eiU",
+  "notion_url": "https://app.notion.com/p/442199fbcc75811d99d4f1c0b3488c2d",
+  "edited": "2026-12-26T09:05:07.623Z",
+  "epub": "books/huberman/2021-03-08-tools-for-managing-stress-anxiety.epub",
+  "cover": "books/huberman/2021-03-08-tools-for-managing-stress-anxiety.png",
+  "sha256": "6d915a2f241519b0"
+}
