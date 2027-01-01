@@ -821,6 +821,7 @@ def main() -> None:
     parser.add_argument("--guest", default="", help="Guest / Lineup")
     parser.add_argument("--summary", default="", help="Executive summary")
     parser.add_argument("--topics", default="", help="Comma-separated topics")
+    parser.add_argument("--notion-url", default="", help="Original Notion page URL for deduplication")
     parser.add_argument("--docs", default="docs", help="Output GitHub Pages docs directory")
     args = parser.parse_args()
 
@@ -839,6 +840,7 @@ def main() -> None:
             "guest": args.guest,
             "summary": args.summary,
             "topics": [t.strip() for t in args.topics.split(",") if t.strip()],
+            "notion_url": args.notion_url,
             "content_md": Path(args.md).read_text(encoding="utf-8"),
         }
     else:
