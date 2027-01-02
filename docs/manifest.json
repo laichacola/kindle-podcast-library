@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T01:39:22Z",
+  "updated": "2027-01-02T09:54:37Z",
   "base_url": "https://laichacola.github.io/kindle-podcast-library",
-  "count": 39,
+  "count": 40,
   "books": [
     {
       "show": "huberman",
@@ -101,6 +101,15 @@
       "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
       "epub": "books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub",
       "sha256": "b2ecfc40d6bcb55b"
+    },
+    {
+      "show": "huberman",
+      "folder": "Huberman Lab",
+      "slug": "2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a",
+      "date": "2026-11-09",
+      "title": "Overcome Addictions and Obsessions of All Kinds | Dr. Anna Lembke",
+      "epub": "books/huberman/2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a.epub",
+      "sha256": "75e7c252fb040db0"
     },
     {
       "show": "huberman",

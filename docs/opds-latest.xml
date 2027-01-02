@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:kindle-podcast-library:latest</id>
   <title>最新更新 · All Podcasts</title>
-  <updated>2027-01-01T01:39:22Z</updated>
+  <updated>2027-01-02T09:54:37Z</updated>
   <author><name>Notion Podcast Library</name></author>
   <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-latest.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -115,6 +115,16 @@
     <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
     <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub" type="application/epub+zip"/>
+  </entry>
+  <entry>
+    <title>[2026-11-09] Overcome Addictions and Obsessions of All Kinds | Dr. Anna Lembke</title>
+    <id>urn:kindle-podcast-library:huberman:2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a</id>
+    <updated>2027-01-02T09:35:00.000Z</updated>
+    <author><name>Andrew Huberman (Summary)</name></author>
+    <summary type="text">[2h 16m · Dr. Anna Lembke, MD (Chief of Addiction Medicine Dual Diagnosis Clinic, Stanford)] 史丹福成癮醫學雙重診斷門診主任 Dr. Anna Lembke 指出嚴重成癮本質係對「控制感（control）」上癮；全集拆解多巴胺苦樂天秤、數碼媒體成癮（佔史丹福青少年門診 50%）、30 日戒斷重置實驗（第 3–4 週約 80% 好轉）、PAG 與 serotonin 驅動嘅「徹底臣服（radical surrender）」、共依存「放手鬆繩」，以及 GLP-1、診所監督 ketamine（Montreal Model）與迷幻藥風險定位。</summary>
+    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a.png" type="image/png"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a.png" type="image/png"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-and-obsessions-of-all-kinds-dr-a.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>[2026-11-02] Access the Sublime &amp; Live Your Best Life | Robert Greene</title>
