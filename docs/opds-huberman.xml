@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:kindle-podcast-library:huberman</id>
   <title>Huberman Lab Summaries</title>
-  <updated>2027-01-02T09:54:37Z</updated>
+  <updated>2027-01-02T09:55:45Z</updated>
   <author><name>Notion Podcast Library</name></author>
   <link rel="self" href="https://laichacola.github.io/kindle-podcast-library/opds-huberman.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://laichacola.github.io/kindle-podcast-library/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -75,16 +75,6 @@
     <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.png" type="image/png"/>
     <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.png" type="image/png"/>
     <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.epub" type="application/epub+zip"/>
-  </entry>
-  <entry>
-    <title>[2026-11-09] Overcome Addictions &amp; Obsessions of All Kinds | Dr. Anna Lembke</title>
-    <id>urn:kindle-podcast-library:huberman:2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna</id>
-    <updated>2026-12-26T08:19:07.905Z</updated>
-    <author><name>Andrew Huberman (Summary)</name></author>
-    <summary type="text">[2h 17m · Dr. Anna Lembke, MD (Chief of Addiction Medicine, Stanford University)] 史丹福成癮醫學主任 Anna Lembke 指出嚴重成癮本質係對「控制感」上癮，拆解苦樂天秤、30 日多巴胺重置實驗（第 3–4 週約 80% 好轉）、PAG 與臣服機制，以及 GLP-1 與臨床 ketamine 在戒癮中嘅定位。</summary>
-    <link rel="http://opds-spec.org/image" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
-    <link rel="http://opds-spec.org/image/thumbnail" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.png" type="image/png"/>
-    <link rel="http://opds-spec.org/acquisition" href="https://laichacola.github.io/kindle-podcast-library/books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub" type="application/epub+zip"/>
   </entry>
   <entry>
     <title>[2026-11-09] Overcome Addictions and Obsessions of All Kinds | Dr. Anna Lembke</title>

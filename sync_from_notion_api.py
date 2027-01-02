@@ -297,6 +297,13 @@ def sync_all(docs_dir: Path, base_url: str, token: str, force: bool = False) -> 
                 "content_md": content_md,
             }
             rec = build_episode_epub(ep, docs_dir)
+            if prev is not None and prev.get("slug") and prev["slug"] != rec["slug"]:
+                old_slug = prev["slug"]
+                for ext in (".epub", ".png", ".json"):
+                    old_f = docs_dir / "books" / show / f"{old_slug}{ext}"
+                    if old_f.exists():
+                        old_f.unlink()
+                        print(f"       Removed stale renamed file: {old_f.name}")
             print(f"       Built -> {rec['epub']}")
             updated_count += 1
 

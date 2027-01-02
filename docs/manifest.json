@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02T09:54:37Z",
+  "updated": "2027-01-02T09:55:45Z",
   "base_url": "https://laichacola.github.io/kindle-podcast-library",
-  "count": 40,
+  "count": 39,
   "books": [
     {
       "show": "huberman",
@@ -92,15 +92,6 @@
       "title": "Mushrooms for the Mind & Immune System | Paul Stamets",
       "epub": "books/huberman/2026-11-16-mushrooms-for-the-mind-immune-system-paul-stamets.epub",
       "sha256": "51741b413f7665c1"
-    },
-    {
-      "show": "huberman",
-      "folder": "Huberman Lab",
-      "slug": "2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna",
-      "date": "2026-11-09",
-      "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
-      "epub": "books/huberman/2026-11-09-overcome-addictions-obsessions-of-all-kinds-dr-anna.epub",
-      "sha256": "b2ecfc40d6bcb55b"
     },
     {
       "show": "huberman",
